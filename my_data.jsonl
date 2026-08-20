@@ -1,0 +1,17 @@
+{"input": "summarize: The company reported quarterly revenue of $51 million, up 18% from the previous year. Growth was driven mainly by the Cloud Services segment, which grew 32% year-over-year. Gross margin improved to 62%, compared to 58% a year ago.", "target": "Revenue rose 18% to $51M, led by 32% growth in Cloud Services; gross margin improved to 62%."}
+{"input": "summarize: Researchers found that students who reviewed material in short daily sessions retained information significantly better than those who crammed the night before an exam. The effect was strongest for subjects involving memorization, such as vocabulary and formulas.", "target": "Daily short study sessions improve retention more than cramming, especially for memorization-heavy subjects."}
+{"input": "summarize: The city council approved a new budget for road repairs, allocating $2.3 million for pothole fixes and $1.1 million for new bike lanes. Construction is expected to begin in the spring and finish before the end of the year.", "target": "City council approved $2.3M for road repairs and $1.1M for bike lanes, with construction starting in spring."}
+{"input": "question: What is the capital of France? context: France is a country in Western Europe. Its capital and largest city is Paris, known for landmarks such as the Eiffel Tower.", "target": "Paris"}
+{"input": "question: Who wrote the novel 1984? context: 1984 is a dystopian novel published in 1949 by English author George Orwell, exploring themes of surveillance and totalitarianism.", "target": "George Orwell"}
+{"input": "question: What year did the company launch its first product? context: The company was founded in 2015 and launched its first product, a mobile app, in 2017 after two years of development.", "target": "2017"}
+{"input": "question: How many segments does the revenue report mention? context: The revenue report breaks down earnings into four segments: Enterprise Software, Cloud Services, Professional Services, and Support & Maintenance.", "target": "Four segments"}
+{"input": "classify sentiment: This movie was absolutely amazing, I loved every minute of it!", "target": "positive"}
+{"input": "classify sentiment: The food was cold and the service was extremely slow.", "target": "negative"}
+{"input": "classify sentiment: The product works as described, nothing special but does the job.", "target": "neutral"}
+{"input": "classify sentiment: Worst customer support experience I have ever had.", "target": "negative"}
+{"input": "classify sentiment: I am so happy with how this turned out, exceeded my expectations!", "target": "positive"}
+{"input": "classify topic: The senate voted today on a new bill regarding healthcare funding.", "target": "politics"}
+{"input": "classify topic: Scientists discovered a new exoplanet that may support liquid water.", "target": "science"}
+{"input": "classify topic: The local team won the championship game in overtime last night.", "target": "sports"}
+{"input": "paraphrase: The weather today is extremely hot and humid.", "target": "It's very hot and humid outside today."}
+{"input": "paraphrase: She quickly finished her homework before dinner.", "target": "She completed her homework fast, before eating dinner."}

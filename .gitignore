@@ -1,0 +1,78 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env
+
+
+# ==============================
+# Hugging Face / ML Models
+# ==============================
+
+LEARNING.md
+script.py
+
+# Fine-tuned models
+my-finetuned-t5-small/
+t5-small-finetuned/
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# Model checkpoints
+checkpoint-*/
+
+
+# ==============================
+# Jupyter
+# ==============================
+
+.ipynb_checkpoints/
+
+
+# ==============================
+# Python packages / builds
+# ==============================
+
+*.egg-info/
+dist/
+build/
+
+
+# ==============================
+# macOS
+# ==============================
+
+.DS_Store
+
+
+# ==============================
+# IDE / Editor
+# ==============================
+
+.vscode/
+.idea/
+
+
+# ==============================
+# Logs
+# ==============================
+
+*.log
+
+
+# ==============================
+# Temporary files
+# ==============================
+
+*.tmp
+*.temp
