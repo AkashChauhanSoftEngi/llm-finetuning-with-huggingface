@@ -8,11 +8,13 @@ finetuned_path = "./my-finetuned-t5-small"
 
 # True  = train/fine-tune
 # False = don't train, just use existing fine-tuned model
-TRAIN_MODEL = False
+TRAIN_MODEL = True
 
+print("\n\n")
+print("="*50)
 
 # ---- 1. Load model + tokenizer ----
-if os.path.exists(finetuned_path):
+if (os.path.exists(finetuned_path) and TRAIN_MODEL!=True):
     print("Fine-tuned model already exists. Loading it...")
 
     tokenizer = AutoTokenizer.from_pretrained(finetuned_path)
@@ -32,6 +34,9 @@ else:
 
         # ---- 3. Tokenize ----
         def tokenize(batch):
+
+            print("🔥 TOKENIZE FUNCTION WAS CALLED")
+
             inputs = tokenizer(
                 batch["input"],
                 padding="max_length",
@@ -45,8 +50,11 @@ else:
                 truncation=True,
                 max_length=16
             )
-
+            
             inputs["labels"] = targets["input_ids"]
+
+            print("LABELS:", inputs["labels"])
+            print("TARGET IDS:", targets["input_ids"])
 
             return inputs
 
@@ -93,12 +101,20 @@ else:
 # ---- 7. Quick sanity check ----
 test_input = "summarize: The company reported quarterly revenue of $51 million, up 18% from last year, driven by strong growth in Cloud Services."
 
-inputs = tokenizer(test_input, return_tensors="pt")
+input_tokenized = tokenizer(test_input, return_tensors="pt")
 
-output = model.generate(
-    **inputs,
+output_tokenized = model.generate(
+    **input_tokenized,
     max_new_tokens=30
 )
 
+output = tokenizer.decode(output_tokenized[0], skip_special_tokens=True)
+
+# print("Test tokenized input:", input_tokenized)
+print()
+print("-"*50)
 print("Test input:", test_input)
-print("Test output:", tokenizer.decode(output[0], skip_special_tokens=True))
+print("-"*50)
+print("Test output:", output)
+print("="*50)
+print()
